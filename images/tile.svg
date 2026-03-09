@@ -1,0 +1,79 @@
+<svg width="248" height="216" viewBox="0 0 248 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_67_967" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="248" height="216">
+<rect width="248" height="216" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_67_967)">
+<circle cx="-16" cy="108" r="72" stroke="#7528CA"/>
+<circle cx="-16" cy="180" r="72" stroke="#7528CA"/>
+<circle cx="46" cy="144" r="72" transform="rotate(-90 46 144)" stroke="#7528CA"/>
+<circle cx="-16" cy="108" r="72" transform="rotate(180 -16 108)" stroke="#7528CA"/>
+<circle cx="-16" cy="36" r="72" transform="rotate(180 -16 36)" stroke="#7528CA"/>
+<circle cx="-16" cy="36" r="72" stroke="#7528CA"/>
+<circle cx="-16" cy="108" r="72" stroke="#7528CA"/>
+<circle cx="46" cy="72" r="72" transform="rotate(-90 46 72)" stroke="#7528CA"/>
+<circle cx="-16" cy="180" r="72" transform="rotate(180 -16 180)" stroke="#7528CA"/>
+<circle cx="-16" cy="108" r="72" transform="rotate(180 -16 108)" stroke="#7528CA"/>
+<circle cx="108" cy="108" r="72" stroke="#7528CA"/>
+<circle cx="108" cy="180" r="72" stroke="#7528CA"/>
+<circle cx="170" cy="144" r="72" transform="rotate(-90 170 144)" stroke="#7528CA"/>
+<circle cx="108" cy="108" r="72" transform="rotate(180 108 108)" stroke="#7528CA"/>
+<circle cx="108" cy="36" r="72" transform="rotate(180 108 36)" stroke="#7528CA"/>
+<circle cx="46" cy="72" r="72" transform="rotate(90 46 72)" stroke="#7528CA"/>
+<circle cx="108" cy="36" r="72" stroke="#7528CA"/>
+<circle cx="108" cy="108" r="72" stroke="#7528CA"/>
+<circle cx="170" cy="72" r="72" transform="rotate(-90 170 72)" stroke="#7528CA"/>
+<circle cx="108" cy="180" r="72" transform="rotate(180 108 180)" stroke="#7528CA"/>
+<circle cx="108" cy="108" r="72" transform="rotate(180 108 108)" stroke="#7528CA"/>
+<circle cx="46" cy="144" r="72" transform="rotate(90 46 144)" stroke="#7528CA"/>
+<circle cx="108" cy="-36" r="72" stroke="#7528CA"/>
+<circle cx="108" cy="36" r="72" stroke="#7528CA"/>
+<circle cx="170" cy="-3.14722e-06" r="72" transform="rotate(-90 170 -3.14722e-06)" stroke="#7528CA"/>
+<circle cx="108" cy="-36" r="72" transform="rotate(180 108 -36)" stroke="#7528CA"/>
+<circle cx="46" cy="-72" r="72" transform="rotate(90 46 -72)" stroke="#7528CA"/>
+<circle cx="108" cy="-36" r="72" stroke="#7528CA"/>
+<circle cx="170" cy="-72" r="72" transform="rotate(-90 170 -72)" stroke="#7528CA"/>
+<circle cx="108" cy="36" r="72" transform="rotate(180 108 36)" stroke="#7528CA"/>
+<circle cx="108" cy="-36" r="72" transform="rotate(180 108 -36)" stroke="#7528CA"/>
+<circle cx="46" cy="9.44166e-06" r="72" transform="rotate(90 46 9.44166e-06)" stroke="#7528CA"/>
+<circle cx="108" cy="252" r="72" stroke="#7528CA"/>
+<circle cx="170" cy="288" r="72" transform="rotate(-90 170 288)" stroke="#7528CA"/>
+<circle cx="108" cy="252" r="72" transform="rotate(180 108 252)" stroke="#7528CA"/>
+<circle cx="108" cy="180" r="72" transform="rotate(180 108 180)" stroke="#7528CA"/>
+<circle cx="46" cy="216" r="72" transform="rotate(90 46 216)" stroke="#7528CA"/>
+<circle cx="108" cy="180" r="72" stroke="#7528CA"/>
+<circle cx="108" cy="252" r="72" stroke="#7528CA"/>
+<circle cx="170" cy="216" r="72" transform="rotate(-90 170 216)" stroke="#7528CA"/>
+<circle cx="108" cy="252" r="72" transform="rotate(180 108 252)" stroke="#7528CA"/>
+<circle cx="46" cy="288" r="72" transform="rotate(90 46 288)" stroke="#7528CA"/>
+<circle cx="232" cy="108" r="72" stroke="#7528CA"/>
+<circle cx="232" cy="180" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="144" r="72" transform="rotate(-90 294 144)" stroke="#7528CA"/>
+<circle cx="232" cy="108" r="72" transform="rotate(180 232 108)" stroke="#7528CA"/>
+<circle cx="232" cy="36" r="72" transform="rotate(180 232 36)" stroke="#7528CA"/>
+<circle cx="170" cy="72" r="72" transform="rotate(90 170 72)" stroke="#7528CA"/>
+<circle cx="232" cy="36" r="72" stroke="#7528CA"/>
+<circle cx="232" cy="108" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="72" r="72" transform="rotate(-90 294 72)" stroke="#7528CA"/>
+<circle cx="232" cy="180" r="72" transform="rotate(180 232 180)" stroke="#7528CA"/>
+<circle cx="232" cy="108" r="72" transform="rotate(180 232 108)" stroke="#7528CA"/>
+<circle cx="170" cy="144" r="72" transform="rotate(90 170 144)" stroke="#7528CA"/>
+<circle cx="294" cy="72" r="72" transform="rotate(90 294 72)" stroke="#7528CA"/>
+<circle cx="294" cy="144" r="72" transform="rotate(90 294 144)" stroke="#7528CA"/>
+<circle cx="-16" cy="252" r="72" transform="rotate(-90 -16 252)" stroke="#7528CA"/>
+<circle cx="-16" cy="-36" r="72" transform="rotate(-90 -16 -36)" stroke="#7528CA"/>
+<circle cx="294" cy="288" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="288" r="72" transform="rotate(180 294 288)" stroke="#7528CA"/>
+<circle cx="294" cy="216" r="72" transform="rotate(180 294 216)" stroke="#7528CA"/>
+<circle cx="232" cy="252" r="72" transform="rotate(90 232 252)" stroke="#7528CA"/>
+<circle cx="294" cy="216" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="288" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="288" r="72" transform="rotate(180 294 288)" stroke="#7528CA"/>
+<circle cx="294" cy="-72" r="72" stroke="#7528CA"/>
+<circle cx="294" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="-72" r="72" transform="rotate(180 294 -72)" stroke="#7528CA"/>
+<circle cx="294" cy="-72" r="72" stroke="#7528CA"/>
+<circle cx="294" cy="6.29444e-06" r="72" transform="rotate(180 294 6.29444e-06)" stroke="#7528CA"/>
+<circle cx="294" cy="-72" r="72" transform="rotate(180 294 -72)" stroke="#7528CA"/>
+<circle cx="232" cy="-36" r="72" transform="rotate(90 232 -36)" stroke="#7528CA"/>
+</g>
+</svg>
